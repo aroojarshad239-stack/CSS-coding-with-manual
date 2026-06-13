@@ -1,0 +1,58 @@
+body{
+    margin:0;
+    font-family:Arial;
+}
+
+.header{
+    background:black;
+    color:white;
+    padding:15px;
+}
+
+.header h2{
+    display:inline;
+}
+
+.header ul{
+    float:right;
+    margin:0;
+}
+
+.header ul li{
+    display:inline;
+    margin-left:15px;
+}
+
+.header ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    text-align:center;
+    background:#e5e5e5;
+    padding:120px 20px;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+.hero button{
+    background:black;
+    color:white;
+    border:none;
+    padding:10px 20px;
+}
+
+.products{
+    text-align:center;
+    padding:30px;
+}
+
+.card{
+    border:1px solid gray;
+    width:200px;
+    margin:15px auto;
+    padding:15px;
+}
